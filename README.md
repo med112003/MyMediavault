@@ -40,4 +40,3 @@ jobs:
         with:
           name: MyMediaVault-APK
           path: extracted/MyMediaVault/app/build/outputs/apk/debug/*.apk
-# MyMediavault
